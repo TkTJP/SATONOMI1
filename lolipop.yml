@@ -1,0 +1,3 @@
+on:push:branches:[main]:
+uses:SamKirkland/FTP-Deploy-Action@4.3.0:
+with:ftp-server:${{secrets.FTP_SERVER}}:
